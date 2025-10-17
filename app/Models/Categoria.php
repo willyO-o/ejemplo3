@@ -1,0 +1,33 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+/**
+ * Class Categoria
+ *
+ * @property $id
+ * @property $nombre_categoria
+ * @property $descripcion_categoria
+ * @property $estado_categoria
+ * @property $created_at
+ * @property $updated_at
+ *
+ * @package App
+ * @mixin \Illuminate\Database\Eloquent\Builder
+ */
+class Categoria extends Model
+{
+    
+    protected $perPage = 20;
+
+    /**
+     * The attributes that are mass assignable.
+     *
+     * @var array<int, string>
+     */
+    protected $fillable = ['nombre_categoria', 'descripcion_categoria', 'estado_categoria'];
+
+
+}
